@@ -3,9 +3,9 @@
 
 import PackageDescription
 
-let version: String = "26.46.0-RC"
-let urlVersion: String = "26.46.0"
-let checksum: String = "394caf27290095b6061eca6effd3a2147971367445324711cb632ae4e0a61b55"
+let version: String = "26.46.1-RC"
+let urlVersion: String = "26.46.1"
+let checksum: String = "a91454098eaf9494e56c840643e4ff02077b6774c9f94d20258a1303b6a802ef"
 let catnipVersion = Version(0, 0, 11)
 
 let dependencies: [Target.Dependency] = [
